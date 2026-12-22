@@ -1,82 +1,253 @@
+```html
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Main Berdua</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
-:root{--bg:#fff;--fg:#000;--mute:#707070;--line:#e4e4e4;--edge:#dcdcdc;--hover:#f5f5f5;--sans:'Poppins',system-ui,sans-serif}
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{background:var(--bg);color:var(--fg);font-family:var(--sans);min-height:100%}
-body{display:flex;flex-direction:column;min-height:100vh;-webkit-font-smoothing:antialiased}
-main{flex:1;display:flex;align-items:center;justify-content:center;padding:40px 16px}
-.wrap{width:100%;max-width:680px;text-align:center;animation:in .35s ease}
-@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.logo{font-weight:600;font-size:clamp(32px,8vw,48px);letter-spacing:-.03em;line-height:1.1}
-.sub{font-size:14px;line-height:1.65;color:var(--mute);margin:12px auto 30px;max-width:460px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;text-align:left}
-.g{display:flex;flex-direction:column;gap:6px;border:1px solid var(--edge);border-radius:16px;padding:20px;color:inherit;text-decoration:none;transition:all .15s;min-height:168px}
-.g:hover{background:var(--fg);color:var(--bg);border-color:var(--fg);transform:translateY(-2px)}
-.g .ic{font-size:30px;line-height:1;margin-bottom:6px;font-family:var(--sans)}
-.g b{font-weight:600;font-size:17px;letter-spacing:-.01em}
-.g p{font-size:12.5px;line-height:1.55;color:var(--mute);flex:1}
-.g:hover p{color:#bbb}
-.g .go{font-size:12px;font-weight:500;margin-top:4px}
-.how{margin:26px auto 0;max-width:520px;border:1px solid var(--line);border-radius:12px;padding:14px 18px;font-size:12px;line-height:1.75;color:var(--mute)}
-.how b{color:var(--fg);font-weight:500}
-.by{font-size:12px;color:var(--mute);margin-top:22px}
-.by b{color:var(--fg);font-weight:600}
-.g:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - 7px);justify-self:center}
-@media(max-width:520px){.grid{grid-template-columns:1fr}.g{min-height:0}.g:last-child:nth-child(odd){width:auto}}
+:root{
+  --bg:#fff;
+  --fg:#000;
+  --mute:#707070;
+  --line:#e4e4e4;
+  --edge:#dcdcdc;
+  --hover:#f5f5f5;
+  --sans:'Poppins',system-ui,sans-serif;
+}
+
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html,body{
+  background:var(--bg);
+  color:var(--fg);
+  font-family:var(--sans);
+  min-height:100%;
+}
+
+body{
+  display:flex;
+  flex-direction:column;
+  min-height:100vh;
+  -webkit-font-smoothing:antialiased;
+}
+
+main{
+  flex:1;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:40px 16px;
+}
+
+.wrap{
+  width:100%;
+  max-width:680px;
+  text-align:center;
+  animation:in .35s ease;
+}
+
+@keyframes in{
+  from{opacity:0;transform:translateY(8px)}
+  to{opacity:1;transform:none}
+}
+
+.logo{
+  font-weight:600;
+  font-size:clamp(32px,8vw,48px);
+  letter-spacing:-.03em;
+  line-height:1.1;
+}
+
+.sub{
+  font-size:14px;
+  line-height:1.65;
+  color:var(--mute);
+  margin:12px auto 30px;
+  max-width:460px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:14px;
+  text-align:left;
+}
+
+.g{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  border:1px solid var(--edge);
+  border-radius:16px;
+  padding:20px;
+  color:inherit;
+  text-decoration:none;
+  transition:all .15s;
+  min-height:168px;
+}
+
+.g:hover{
+  background:var(--fg);
+  color:var(--bg);
+  border-color:var(--fg);
+  transform:translateY(-2px);
+}
+
+.g .ic{
+  font-size:30px;
+  line-height:1;
+  margin-bottom:6px;
+  font-family:var(--sans);
+}
+
+.g b{
+  font-weight:600;
+  font-size:17px;
+  letter-spacing:-.01em;
+}
+
+.g p{
+  font-size:12.5px;
+  line-height:1.55;
+  color:var(--mute);
+  flex:1;
+}
+
+.g:hover p{
+  color:#bbb;
+}
+
+.g .go{
+  font-size:12px;
+  font-weight:500;
+  margin-top:4px;
+}
+
+.how{
+  margin:26px auto 0;
+  max-width:520px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:14px 18px;
+  font-size:12px;
+  line-height:1.75;
+  color:var(--mute);
+}
+
+.how b{
+  color:var(--fg);
+  font-weight:500;
+}
+
+.by{
+  font-size:12px;
+  color:var(--mute);
+  margin-top:22px;
+}
+
+.by b{
+  color:var(--fg);
+  font-weight:600;
+}
+
+.g:last-child:nth-child(odd){
+  grid-column:1/-1;
+  width:calc(50% - 7px);
+  justify-self:center;
+}
+
+@media(max-width:520px){
+  .grid{
+    grid-template-columns:1fr;
+  }
+
+  .g{
+    min-height:0;
+  }
+
+  .g:last-child:nth-child(odd){
+    width:auto;
+  }
+}
 </style>
 </head>
+
 <body>
 <main>
   <div class="wrap">
+
     <div class="logo">Main Berdua</div>
-    <p class="sub">Kumpulan game untuk dimainkan berdua. Pilih game yang tersedia dan mulai bermain bersama.</p>
+
+    <p class="sub">
+      Kumpulan game untuk dimainkan berdua. Pilih game yang tersedia dan mulai bermain bersama.
+    </p>
 
     <div class="grid">
+
       <a class="g" href="https://pauluskelvinwiranata761.github.io/reaksi-kilat/">
         <div class="ic">⚡︎</div>
         <b>Reaksi Kilat</b>
         <p>Adu refleks dan otak dengan banyak tantangan: warna, angka, urutan, hitung, dan lainnya.</p>
         <span class="go">Main →</span>
       </a>
+
       <a class="g" href="https://pauluskelvinwiranata761.github.io/kartu-pasangan-duel/">
         <div class="ic">◆</div>
         <b>Kartu Pasangan Duel</b>
         <p>Adu ingatan mencari pasangan kartu. Awas kartu jebakan yang menghanguskan poinmu.</p>
         <span class="go">Main →</span>
       </a>
+
       <a class="g" href="https://pauluskelvinwiranata761.github.io/tebak-gambar/">
         <div class="ic">✎</div>
         <b>Tebak Gambar</b>
         <p>Bergantian menggambar kata rahasia dan menebak. Makin cepat benar, makin besar poinnya.</p>
         <span class="go">Main →</span>
       </a>
+
       <a class="g" href="https://pauluskelvinwiranata761.github.io/tebak-kode/">
         <div class="ic">▦</div>
         <b>Tebak Kode</b>
         <p>Pecahkan kode rahasia lawanmu lewat petunjuk dari setiap tebakan.</p>
         <span class="go">Main →</span>
       </a>
+
       <a class="g" href="https://pauluskelvinwiranata761.github.io/satu-pikiran/">
         <div class="ic">◐</div>
         <b>Satu Pikiran</b>
         <p>Uji kekompakan: apakah kalian berdua bisa punya pikiran yang sama?</p>
         <span class="go">Main →</span>
       </a>
+
+      <a class="g" href="https://pauluskelvinwiranata761.github.io/susun-gambar/">
+        <div class="ic">▧</div>
+        <b>Susun Gambar</b>
+        <p>Susun kepingan gambar yang diacak hingga kembali menjadi gambar utuh.</p>
+        <span class="go">Main →</span>
+      </a>
+
     </div>
 
     <div class="how">
       <b>Cara bermain:</b> satu orang menekan <b>Buat Sesi Baru</b> lalu membagikan kode atau tautan. Temannya memilih game yang sama dan memasukkan kode itu.
     </div>
-    <div class="by">Dibuat oleh <b>Paulus Kelvin Wiranata, S.Kom.</b></div>
+
+    <div class="by">
+      Dibuat oleh <b>Paulus Kelvin Wiranata, S.Kom.</b>
+    </div>
+
   </div>
 </main>
 </body>
 </html>
+```
